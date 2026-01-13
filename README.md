@@ -1,4 +1,4 @@
-## UNPKG
+## LICENSE
 
 Welcome to UNPKG!
 
